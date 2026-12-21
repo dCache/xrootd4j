@@ -58,6 +58,7 @@
       <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
       <maven.javadoc.failOnError>false</maven.javadoc.failOnError>
       <ayza.version>10.0.0</ayza.version>
+      <bouncycastle.version>1.85</bouncycastle.version>
   </properties>
 
   <scm>
@@ -193,17 +194,17 @@
       <dependency>
           <groupId>org.bouncycastle</groupId>
           <artifactId>bcprov-jdk18on</artifactId>
-          <version>1.84</version>
+          <version>${bouncycastle.version}</version>
       </dependency>
       <dependency>
           <groupId>org.bouncycastle</groupId>
           <artifactId>bcpkix-jdk18on</artifactId>
-          <version>1.84</version>
+          <version>${bouncycastle.version}</version>
       </dependency>
       <dependency>
           <groupId>org.bouncycastle</groupId>
           <artifactId>bcutil-jdk18on</artifactId>
-          <version>1.84</version>
+          <version>${bouncycastle.version}</version>
       </dependency>
       <dependency>
           <groupId>org.dcache</groupId>
